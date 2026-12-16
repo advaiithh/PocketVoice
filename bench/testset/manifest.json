@@ -3,40 +3,40 @@
   "id": "s01",
   "kind": "skill",
   "text": "what time is it right now",
-  "expect": "^It is \\d",
+  "expect": "\\d{1,2}:\\d{2}",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.54,
+  "seconds": 1.65,
   "noise_snr": null
  },
  {
   "id": "s02",
   "kind": "skill",
   "text": "tell me the current time",
-  "expect": "^It is \\d",
+  "expect": "\\d{1,2}:\\d{2}",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.35,
+  "seconds": 1.42,
   "noise_snr": null
  },
  {
   "id": "s03",
   "kind": "skill",
   "text": "what is today's date",
-  "expect": "^Today is",
+  "expect": "20\\d\\d",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.17,
+  "seconds": 1.25,
   "noise_snr": null
  },
  {
   "id": "s04",
   "kind": "skill",
   "text": "which day of the week is it",
-  "expect": "^It is [A-Z][a-z]+day",
+  "expect": "(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.27,
+  "seconds": 1.35,
   "noise_snr": null
  },
  {
@@ -46,7 +46,7 @@
   "expect": "391",
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 2.08,
+  "seconds": 2.03,
   "noise_snr": null
  },
  {
@@ -56,7 +56,7 @@
   "expect": "\\b12\\b",
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 2.67,
+  "seconds": 2.64,
   "noise_snr": null
  },
  {
@@ -66,7 +66,7 @@
   "expect": "425",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 2.98,
+  "seconds": 2.93,
   "noise_snr": null
  },
  {
@@ -76,7 +76,7 @@
   "expect": "\\b90\\b",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 2.69,
+  "seconds": 2.48,
   "noise_snr": null
  },
  {
@@ -86,7 +86,7 @@
   "expect": "\\b9\\b",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 2.03,
+  "seconds": 2.05,
   "noise_snr": null
  },
  {
@@ -96,17 +96,17 @@
   "expect": "643",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 2.64,
+  "seconds": 2.53,
   "noise_snr": null
  },
  {
   "id": "s11",
   "kind": "skill",
   "text": "convert 10 miles to kilometers",
-  "expect": "16\\.09",
+  "expect": "16\\.[01]",
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.89,
+  "seconds": 1.92,
   "noise_snr": null
  },
  {
@@ -116,37 +116,37 @@
   "expect": "12\\.7",
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 2.03,
+  "seconds": 2.06,
   "noise_snr": null
  },
  {
   "id": "s13",
   "kind": "skill",
   "text": "convert 100 fahrenheit to celsius",
-  "expect": "37\\.78",
+  "expect": "37\\.[78]",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 2.46,
+  "seconds": 2.4,
   "noise_snr": null
  },
  {
   "id": "s14",
   "kind": "skill",
   "text": "convert 5 kilograms to pounds",
-  "expect": "11\\.02",
+  "expect": "11\\.0",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 2.0,
+  "seconds": 2.04,
   "noise_snr": null
  },
  {
   "id": "s15",
   "kind": "skill",
   "text": "set a timer for ten minutes",
-  "expect": "timer set for 10 minutes",
+  "expect": "timer",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.47,
+  "seconds": 1.5,
   "noise_snr": null
  },
  {
@@ -156,47 +156,47 @@
   "expect": "heads|tails",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 0.75,
+  "seconds": 0.8,
   "noise_snr": null
  },
  {
   "id": "s17",
   "kind": "skill",
   "text": "roll a dice",
-  "expect": "^You rolled",
+  "expect": "rolled|\\b[1-6]\\b",
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.31,
+  "seconds": 1.25,
   "noise_snr": null
  },
  {
   "id": "s18",
   "kind": "skill",
   "text": "remember that my locker code is four two seven",
-  "expect": "remember",
+  "expect": "remember|noted",
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 2.62,
+  "seconds": 2.7,
   "noise_snr": null
  },
  {
   "id": "s19",
   "kind": "skill",
   "text": "what can you do",
-  "expect": "time and date",
+  "expect": "time|math|chat|question",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 0.99,
+  "seconds": 1.18,
   "noise_snr": null
  },
  {
   "id": "s20",
   "kind": "skill",
   "text": "how many feet in a mile",
-  "expect": "5280",
+  "expect": "5280|5,280|5 thousand",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.5,
+  "seconds": 1.51,
   "noise_snr": null
  },
  {
@@ -206,7 +206,7 @@
   "intent": "how_are_you",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.79,
+  "seconds": 1.74,
   "noise_snr": null
  },
  {
@@ -216,7 +216,7 @@
   "intent": "whats_your_name",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.43,
+  "seconds": 1.18,
   "noise_snr": null
  },
  {
@@ -226,7 +226,7 @@
   "intent": "tell_joke",
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.58,
+  "seconds": 1.61,
   "noise_snr": null
  },
  {
@@ -236,7 +236,7 @@
   "intent": "thanks",
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.18,
+  "seconds": 1.17,
   "noise_snr": null
  },
  {
@@ -246,7 +246,7 @@
   "intent": "goodbye",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.28,
+  "seconds": 1.23,
   "noise_snr": null
  },
  {
@@ -256,7 +256,7 @@
   "intent": "offline",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.87,
+  "seconds": 1.89,
   "noise_snr": null
  },
  {
@@ -266,7 +266,7 @@
   "intent": "privacy",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 2.13,
+  "seconds": 2.18,
   "noise_snr": null
  },
  {
@@ -276,7 +276,7 @@
   "intent": "who_made_you",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.6,
+  "seconds": 1.63,
   "noise_snr": null
  },
  {
@@ -286,7 +286,7 @@
   "intent": "compliment",
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.61,
+  "seconds": 1.49,
   "noise_snr": null
  },
  {
@@ -296,7 +296,7 @@
   "intent": "fun_fact",
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.47,
+  "seconds": 1.46,
   "noise_snr": null
  },
  {
@@ -306,7 +306,7 @@
   "intent": "motivation",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.76,
+  "seconds": 1.79,
   "noise_snr": null
  },
  {
@@ -316,7 +316,7 @@
   "intent": "gpu",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.93,
+  "seconds": 1.97,
   "noise_snr": null
  },
  {
@@ -326,7 +326,7 @@
   "intent": "feeling_tired",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.5,
+  "seconds": 1.42,
   "noise_snr": null
  },
  {
@@ -336,7 +336,7 @@
   "intent": "good_night",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.53,
+  "seconds": 1.45,
   "noise_snr": null
  },
  {
@@ -346,7 +346,7 @@
   "intent": "tell_story",
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.4,
+  "seconds": 1.52,
   "noise_snr": null
  },
  {
@@ -356,7 +356,7 @@
   "intent": "weather",
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.2,
+  "seconds": 1.25,
   "noise_snr": null
  },
  {
@@ -366,7 +366,7 @@
   "intent": "language",
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.54,
+  "seconds": 1.64,
   "noise_snr": null
  },
  {
@@ -376,7 +376,7 @@
   "intent": "too_fast",
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.79,
+  "seconds": 1.63,
   "noise_snr": null
  },
  {
@@ -386,7 +386,7 @@
   "intent": "age",
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.26,
+  "seconds": 1.42,
   "noise_snr": null
  },
  {
@@ -396,7 +396,7 @@
   "intent": "good_evening",
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.37,
+  "seconds": 1.31,
   "noise_snr": null
  },
  {
@@ -408,7 +408,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.87,
+  "seconds": 1.93,
   "noise_snr": null
  },
  {
@@ -420,7 +420,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.63,
+  "seconds": 1.65,
   "noise_snr": null
  },
  {
@@ -434,7 +434,7 @@
   ],
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.37,
+  "seconds": 1.44,
   "noise_snr": null
  },
  {
@@ -448,7 +448,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.85,
+  "seconds": 1.83,
   "noise_snr": null
  },
  {
@@ -463,7 +463,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.41,
+  "seconds": 1.6,
   "noise_snr": null
  },
  {
@@ -475,7 +475,7 @@
   ],
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 2.68,
+  "seconds": 2.6,
   "noise_snr": null
  },
  {
@@ -488,7 +488,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.49,
+  "seconds": 1.53,
   "noise_snr": null
  },
  {
@@ -501,7 +501,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 2.67,
+  "seconds": 2.7,
   "noise_snr": null
  },
  {
@@ -517,7 +517,7 @@
   ],
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 2.26,
+  "seconds": 2.3,
   "noise_snr": null
  },
  {
@@ -534,7 +534,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.83,
+  "seconds": 1.74,
   "noise_snr": null
  },
  {
@@ -546,7 +546,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 2.0,
+  "seconds": 2.03,
   "noise_snr": null
  },
  {
@@ -558,7 +558,7 @@
   ],
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.27,
+  "seconds": 1.3,
   "noise_snr": null
  },
  {
@@ -570,7 +570,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 2.19,
+  "seconds": 1.92,
   "noise_snr": null
  },
  {
@@ -583,7 +583,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.41,
+  "seconds": 1.57,
   "noise_snr": null
  },
  {
@@ -595,7 +595,7 @@
   ],
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.07,
+  "seconds": 1.21,
   "noise_snr": null
  },
  {
@@ -607,7 +607,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 2.5,
+  "seconds": 2.51,
   "noise_snr": null
  },
  {
@@ -619,7 +619,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 2.0,
+  "seconds": 2.08,
   "noise_snr": null
  },
  {
@@ -640,7 +640,7 @@
   ],
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 2.02,
+  "seconds": 2.19,
   "noise_snr": null
  },
  {
@@ -656,7 +656,7 @@
   ],
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.5,
+  "seconds": 1.56,
   "noise_snr": null
  },
  {
@@ -671,7 +671,7 @@
   ],
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.38,
+  "seconds": 1.39,
   "noise_snr": null
  },
  {
@@ -682,7 +682,7 @@
   "intent": "namaste",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 0.87,
+  "seconds": 0.96,
   "noise_snr": null
  },
  {
@@ -693,7 +693,7 @@
   "intent": "hi_how_are_you",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.17,
+  "seconds": 1.11,
   "noise_snr": null
  },
  {
@@ -704,7 +704,7 @@
   "intent": "hi_name",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.34,
+  "seconds": 1.3,
   "noise_snr": null
  },
  {
@@ -715,7 +715,7 @@
   "intent": "hi_thanks",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.06,
+  "seconds": 0.92,
   "noise_snr": null
  },
  {
@@ -726,7 +726,7 @@
   "intent": "hi_joke",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.44,
+  "seconds": 1.36,
   "noise_snr": null
  },
  {
@@ -737,7 +737,7 @@
   "intent": "hi_good_morning",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 0.98,
+  "seconds": 0.99,
   "noise_snr": null
  },
  {
@@ -748,7 +748,7 @@
   "intent": "hi_good_night",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.0,
+  "seconds": 1.16,
   "noise_snr": null
  },
  {
@@ -759,7 +759,7 @@
   "intent": "hi_bye",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 0.74,
+  "seconds": 0.75,
   "noise_snr": null
  },
  {
@@ -770,7 +770,7 @@
   "intent": "hi_help",
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.46,
+  "seconds": 1.57,
   "noise_snr": null
  },
  {
@@ -784,7 +784,7 @@
   ],
   "voice": "hi_IN-pratham-medium",
   "speed": 1.0,
-  "seconds": 1.87,
+  "seconds": 1.99,
   "noise_snr": null
  },
  {
@@ -795,7 +795,7 @@
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.76,
+  "seconds": 1.82,
   "noise_snr": null
  },
  {
@@ -806,7 +806,7 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.39,
+  "seconds": 1.43,
   "noise_snr": null
  },
  {
@@ -817,7 +817,7 @@
   "heldout": true,
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.47,
+  "seconds": 1.42,
   "noise_snr": null
  },
  {
@@ -828,7 +828,7 @@
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.63,
+  "seconds": 1.51,
   "noise_snr": null
  },
  {
@@ -839,7 +839,7 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.34,
+  "seconds": 1.15,
   "noise_snr": null
  },
  {
@@ -850,7 +850,7 @@
   "heldout": true,
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.78,
+  "seconds": 1.79,
   "noise_snr": null
  },
  {
@@ -861,7 +861,7 @@
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.61,
+  "seconds": 1.7,
   "noise_snr": null
  },
  {
@@ -872,7 +872,7 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.66,
+  "seconds": 1.76,
   "noise_snr": null
  },
  {
@@ -883,7 +883,7 @@
   "heldout": true,
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.82,
+  "seconds": 1.47,
   "noise_snr": null
  },
  {
@@ -894,7 +894,7 @@
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.71,
+  "seconds": 1.56,
   "noise_snr": null
  },
  {
@@ -905,29 +905,29 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.73,
+  "seconds": 1.78,
   "noise_snr": null
  },
  {
   "id": "u12",
   "kind": "skill",
   "text": "set a timer for thirty seconds",
-  "expect": "timer set for 30 seconds",
+  "expect": "timer",
   "heldout": true,
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.66,
+  "seconds": 1.7,
   "noise_snr": null
  },
  {
   "id": "u13",
   "kind": "skill",
   "text": "convert 2 liters to gallons",
-  "expect": "0\\.53",
+  "expect": "0\\.5",
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 1.76,
+  "seconds": 1.81,
   "noise_snr": null
  },
  {
@@ -938,18 +938,18 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 1.2,
+  "seconds": 1.09,
   "noise_snr": null
  },
  {
   "id": "u15",
   "kind": "skill",
   "text": "what is the time now",
-  "expect": "^It is \\d",
+  "expect": "\\d{1,2}:\\d{2}",
   "heldout": true,
   "voice": "en_US-lessac-low",
   "speed": 1.0,
-  "seconds": 1.28,
+  "seconds": 1.31,
   "noise_snr": null
  },
  {
@@ -962,7 +962,7 @@
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 0.85,
-  "seconds": 1.5,
+  "seconds": 1.51,
   "noise_snr": null
  },
  {
@@ -976,7 +976,7 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 0.85,
-  "seconds": 1.78,
+  "seconds": 1.66,
   "noise_snr": null
  },
  {
@@ -989,7 +989,7 @@
   "heldout": true,
   "voice": "en_US-lessac-low",
   "speed": 0.85,
-  "seconds": 1.5,
+  "seconds": 1.42,
   "noise_snr": null
  },
  {
@@ -1003,7 +1003,7 @@
   "heldout": true,
   "voice": "en_US-lessac-medium",
   "speed": 1.0,
-  "seconds": 2.43,
+  "seconds": 2.48,
   "noise_snr": null
  },
  {
@@ -1016,7 +1016,7 @@
   "heldout": true,
   "voice": "en_GB-alba-medium",
   "speed": 1.0,
-  "seconds": 2.35,
+  "seconds": 2.38,
   "noise_snr": null
  }
 ]

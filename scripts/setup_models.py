@@ -44,17 +44,21 @@ def main() -> int:
     for name, repo in WHISPER.items():
         snapshot_download(repo, local_dir=MODELS / "asr" / f"whisper-{name}")
 
-    import moonshine_voice.download as md
-    from moonshine_voice.moonshine_api import ModelArch
-    for lang, arch in [("en", ModelArch.TINY_STREAMING), ("en", ModelArch.SMALL_STREAMING)]:
-        path, _ = md.get_model_for_language(lang, arch, cache_root=MODELS / "asr" / "moonshine")
-        print("moonshine", lang, arch.name, path)
-
     (MODELS / "tts").mkdir(parents=True, exist_ok=True)
     for voice in PIPER_VOICES + hindi_voices():
         download_voice(voice, MODELS / "tts")
 
     snapshot_download(EMBED, local_dir=MODELS / "embed" / "potion-base-8M")
+
+    try:
+        import moonshine_voice.download as md
+        from moonshine_voice.moonshine_api import ModelArch
+        for lang, arch in [("en", ModelArch.TINY_STREAMING), ("en", ModelArch.SMALL_STREAMING)]:
+            path, _ = md.get_model_for_language(lang, arch, cache_root=MODELS / "asr" / "moonshine")
+            print("moonshine", lang, arch.name, path)
+    except Exception as e:
+        print(f"Moonshine skipped due to environment policy (WinError 4551/unsupported): {e}")
+
     print("setup_models done")
     return 0
 

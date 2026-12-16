@@ -18,6 +18,12 @@ $py = Join-Path $root ".venv\Scripts\python.exe"
 & $py --version
 
 # 3. Ollama models (our own server serves them from the same model store)
+if (-not (Get-Command ollama -ErrorAction SilentlyContinue)) {
+    $ollamaDir = Join-Path $env:LOCALAPPDATA "Programs\Ollama"
+    if (Test-Path (Join-Path $ollamaDir "ollama.exe")) {
+        $env:Path = "$ollamaDir;$env:Path"
+    }
+}
 ollama pull qwen2.5:1.5b-instruct
 ollama pull qwen2.5:0.5b-instruct
 

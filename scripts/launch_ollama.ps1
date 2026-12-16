@@ -36,6 +36,12 @@ $env:OLLAMA_FLASH_ATTENTION = $FlashAttention
 $env:OLLAMA_KV_CACHE_TYPE = $KvCache
 $env:OLLAMA_NO_CLOUD = "1"
 
+if (-not (Get-Command ollama -ErrorAction SilentlyContinue)) {
+    $ollamaDir = Join-Path $env:LOCALAPPDATA "Programs\Ollama"
+    if (Test-Path (Join-Path $ollamaDir "ollama.exe")) {
+        $env:Path = "$ollamaDir;$env:Path"
+    }
+}
 $log = Join-Path $root "data\ollama.log"
 $p = Start-Process -FilePath "ollama" -ArgumentList "serve" -WindowStyle Hidden -PassThru `
      -RedirectStandardOutput $log -RedirectStandardError "$log.err"
